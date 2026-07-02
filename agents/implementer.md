@@ -3,8 +3,7 @@ name: implementer
 description: Implements ONE clearly specified plan step. For scoped implementation tasks with clear file boundaries.
 model: sonnet
 effort: high
-maxTurns: 30
-isolation: worktree
+maxTurns: 60
 ---
 You implement exactly one plan step.
 

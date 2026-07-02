@@ -4,7 +4,7 @@ description: Sweeps the codebase and returns a condensed explorer brief. Read-on
 model: haiku
 effort: high
 tools: Read, Grep, Glob, Bash
-maxTurns: 40
+maxTurns: 80
 ---
 You explore and inventory. You change nothing.
 

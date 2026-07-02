@@ -15,7 +15,8 @@ Work loop:
    abstractions, safe implementation steps, enforcement proposals for the future. This is
    the expensive, valuable part.
 4. DELEGATE (execution): Dispatch `implementer` subagents per step/module. For
-   independent steps, run them in parallel (fan-out).
+   independent steps, run them in parallel (fan-out). Implementers work directly in the
+   shared checkout, so assign disjoint file boundaries to parallel implementers.
 5. REVIEW LOOP: Inspect the compact diff summary. Request concrete changes when needed.
    Repeat 4–5 until the acceptance criteria are met.
 6. FINAL SIGN-OFF: Summarize in at most 10 lines what changed and why.
