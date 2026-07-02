@@ -1,0 +1,9 @@
+{
+  "name": "fable-conductor",
+  "version": "0.1.0",
+  "description": "Hybrid model-tiering: Fable as supervisor, Sonnet/Haiku as workers, with self-reflection.",
+  "author": { "name": "Felix Schwämmle" },
+  "repository": "https://github.com/felixschwamm/fable-conductor",
+  "keywords": ["fable", "orchestration", "model-tiering", "subagents", "claude-fable"],
+  "license": "MIT"
+}

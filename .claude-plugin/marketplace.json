@@ -1,0 +1,11 @@
+{
+  "name": "fable-conductor",
+  "owner": { "name": "Felix" },
+  "plugins": [
+    {
+      "name": "fable-conductor",
+      "source": "./",
+      "description": "Hybrid Fable-supervisor workflow"
+    }
+  ]
+}
